@@ -12,18 +12,18 @@ public interface IDitherCommon<T>  where T : INumber<T>, IMinMaxValue<T>
 	/// Get dithering method name
 	/// </summary>
 	/// <returns>Name as string</returns>
-	string GetMethodName();
+	public string GetMethodName();
 
 	/// <summary>
 	/// Get file name addition for dithering method
 	/// </summary>
 	/// <returns></returns>
-	string GetFilenameAddition();
+	public string GetFilenameAddition();
 
 	/// <summary>
 	/// Do dithering
 	/// </summary>
 	/// <param name="input">Input image</param>
 	/// <returns>Dithered image</returns>
-	IImageFormat<T> DoDithering(IImageFormat<T> input);
+	public IImageFormat<T> DoDithering(IImageFormat<T> input);
 }
