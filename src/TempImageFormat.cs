@@ -1,6 +1,8 @@
 using System;
 using System.Numerics;
 
+namespace Dithering;
+
 /// <summary>
 /// Temp generic INumber based image format. T.MinValue is zero color, T.MaxValue is max color. Channels per color can be defined
 /// </summary>

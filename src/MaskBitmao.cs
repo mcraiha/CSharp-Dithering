@@ -1,6 +1,8 @@
 using System;
 using System.Numerics;
 
+namespace Dithering;
+
 /// <summary>
 /// Class for handling mask bitmap
 /// </summary>

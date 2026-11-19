@@ -6,6 +6,8 @@
 using System;
 using System.Numerics;
 
+namespace Dithering;
+
 /// <summary>
 /// Floyd-Steinberg dithering for RGB
 /// </summary>

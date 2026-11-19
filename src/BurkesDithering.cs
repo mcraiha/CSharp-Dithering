@@ -6,6 +6,8 @@
 using System;
 using System.Numerics;
 
+namespace Dithering;
+
 /// <summary>
 /// Burkes dithering for RGB
 /// </summary>

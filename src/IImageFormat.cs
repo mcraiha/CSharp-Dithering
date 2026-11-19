@@ -1,5 +1,7 @@
 using System.Numerics;
 
+namespace Dithering;
+
 /// <summary>
 /// Interface for our custom image formats
 /// </summary>

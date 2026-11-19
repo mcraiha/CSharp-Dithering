@@ -6,6 +6,8 @@
 using System;
 using System.Numerics;
 
+namespace Dithering;
+
 /// <summary>
 /// Atkinson dithering for RGB
 /// </summary>

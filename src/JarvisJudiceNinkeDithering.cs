@@ -6,6 +6,8 @@
 using System;
 using System.Numerics;
 
+namespace Dithering;
+
 /// <summary>
 /// Jarvis-Judice-Ninke dithering for RGB
 /// </summary>

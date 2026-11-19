@@ -7,6 +7,8 @@
 using System;
 using System.Numerics;
 
+namespace Dithering;
+
 /// <summary>
 /// Abstract base class for dithering implementations that use error pushing
 /// </summary>

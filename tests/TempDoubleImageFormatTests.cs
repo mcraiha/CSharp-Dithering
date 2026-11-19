@@ -3,6 +3,7 @@ using BigGustave;
 using System;
 using System.IO;
 using System.Collections.Generic;
+using Dithering;
 
 namespace tests;
 

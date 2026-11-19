@@ -1,6 +1,7 @@
 ## Version 1.2.0 (released 2026-11-19)
 - Support net11.0 (**FEATURE**)
 - Drop support for .NET 8 (**BREAKING**)
+- Use `Dithering` namespace (**BREAKING**)
 
 ## Version 1.1.1 (released 2025-12-03)
 - Update to .NET 10 (**FEATURE**)

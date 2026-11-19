@@ -1,6 +1,8 @@
 using System;
 using System.Runtime.Intrinsics;
 
+namespace Dithering;
+
 /// <summary>
 /// Temp double based image format. 0.0 is zero color, 1.0 is max color
 /// </summary>

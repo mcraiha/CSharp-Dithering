@@ -1,5 +1,7 @@
 using System.Numerics;
 
+namespace Dithering;
+
 /// <summary>
 /// Blue noise dithering mask
 /// </summary>

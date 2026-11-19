@@ -1,5 +1,7 @@
 using System;
 
+namespace Dithering;
+
 /// <summary>
 /// Temp byte based image format. 0 is zero color, 255 is max color. Channels per color can be defined
 /// </summary>

@@ -6,6 +6,8 @@
 using System;
 using System.Numerics;
 
+namespace Dithering;
+
 /// <summary>
 /// Sierra lite dithering for RGB
 /// </summary>

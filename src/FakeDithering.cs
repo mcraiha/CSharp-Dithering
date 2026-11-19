@@ -6,6 +6,8 @@
 using System;
 using System.Numerics;
 
+namespace Dithering;
+
 /// <summary>
 /// Fake dithering doesn't do any dithering. It only does color reduction
 /// </summary>

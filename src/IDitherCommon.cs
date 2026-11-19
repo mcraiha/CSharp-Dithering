@@ -1,5 +1,7 @@
 using System.Numerics;
 
+namespace Dithering;
+
 /// <summary>
 /// Common interface for all dithering classes 
 /// </summary>
