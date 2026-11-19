@@ -2,6 +2,7 @@
 using BenchmarkDotNet.Attributes;
 using BenchmarkDotNet.Running;
 using BenchmarkDotNet.Jobs;
+using Dithering;
 
 namespace benchmark;
 
@@ -12,7 +13,7 @@ public class TempByteImageFormat1dvs3d
 
 	private TempByteImageFormat threeD = new TempByteImageFormat(new byte[dimension, dimension, 3]);
 
-	FakeDitheringRGB<byte> fake = new FakeDitheringRGB<byte>(TrueColorBytesToWebSafeColorBytes);
+	private FakeDitheringRGB<byte> fake = new FakeDitheringRGB<byte>(TrueColorBytesToWebSafeColorBytes);
 
 	public TempByteImageFormat1dvs3d()
 	{
@@ -34,16 +35,13 @@ public class TempByteImageFormat1dvs3d
 	}
 }
 
-[SimpleJob(RuntimeMoniker.Net80, baseline: true)]
-[SimpleJob(RuntimeMoniker.Net90)]
-[SimpleJob(RuntimeMoniker.Net10_0)]
 [MemoryDiagnoser]
 public class TempDoubleImageFormatModifyPixelChannelsWithQuantError
 {
 	private const int dimension = 256;
 	private TempDoubleImageFormat oneD = new TempDoubleImageFormat(new double[dimension * dimension * 3], dimension, dimension, 3);
 
-	FloydSteinbergDitheringRGB<double> floyd = new FloydSteinbergDitheringRGB<double>(TrueColorBytesToWebSafeColorDoubles);
+	private FloydSteinbergDitheringRGB<double> floyd = new FloydSteinbergDitheringRGB<double>(TrueColorBytesToWebSafeColorDoubles);
 
 	public TempDoubleImageFormatModifyPixelChannelsWithQuantError()
 	{
@@ -62,9 +60,9 @@ public class TempDoubleImageFormatModifyPixelChannelsWithQuantError
 	}
 }
 
-class Program
+public class Program
 {
-	static void Main(string[] args)
+	public static void Main(string[] args)
 	{
 		//var summary = BenchmarkRunner.Run<TempByteImageFormat1dvs3d>();
 		var summary = BenchmarkRunner.Run<TempDoubleImageFormatModifyPixelChannelsWithQuantError>();
